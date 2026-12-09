@@ -3,8 +3,8 @@ import java.util.Scanner;
 public class mergeSort {
     static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int[] arr1 = {2,4,6,8,10};
-        int[] arr2 = {3,5,7,9,11};
+        int[] arr1 = {1,2,3,0,0,0};
+        int[] arr2 = {2,5,6};
         int n1 = arr1.length;
         int n2 = arr2.length;
         int[] ans = new int[n1+n2];
@@ -24,8 +24,8 @@ public class mergeSort {
         while(j<n2){
             ans[k++] = arr2[j++];
         }
-        for (int x=0;x<n;x++){
-            System.out.print(ans[x]+" ");
+        for(int an : ans) {
+            System.out.print(an + " ");
         }
     }
 }
