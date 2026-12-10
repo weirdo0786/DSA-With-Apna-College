@@ -1,7 +1,5 @@
 package Strings;
-
 import java.util.Scanner;
-
 public class charArray {
     static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -13,13 +11,16 @@ public class charArray {
         for (int i = 0; i < str.length(); i++) {
             System.out.println(ch[i]);
         }
-//        System.out.println(ch);
-        String str2 = sc.nextLine();
-        System.out.println(str2);
-        String st = sc.next();
-        System.out.println(st);
-        System.out.println("Sachin");
-
-
+        System.out.println(ch);
+        String strx = "Black : friday";
+        for (int i=0;i<strx.length(); i++){
+            System.out.print(strx.charAt(i)+" ");
+        }
+        System.out.println();
+        System.out.println("Length of the string is : "+strx.length());
+        char c = 'z';
+        System.out.println(c-10);
+        System.out.println('z'-10);
     }
 }
+
