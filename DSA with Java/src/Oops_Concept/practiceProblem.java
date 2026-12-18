@@ -12,5 +12,6 @@ public class practiceProblem {
         s.age=25;
         System.out.println(s.name);
         System.out.println(s.age);
+        System.out.println("Ok done");
     }
 }
